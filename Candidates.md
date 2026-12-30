@@ -1,3 +1,6 @@
-A list of candidates for the good list and working document.
+A list of candidates for the good list and working document. Please note that these are NOT vetted at all. In being in this document does not reflect upon the entity in connection to TheGoodList.
 
-https://www.womensbeanproject.com/
+https://www.womensbeanproject.com
+https://www.social-goods.com
+https://knownsupply.com
+https://changeplease.org
